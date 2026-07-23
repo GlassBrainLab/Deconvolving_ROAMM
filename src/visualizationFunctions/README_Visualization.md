@@ -249,3 +249,4 @@ Use `addpath(genpath('src'))` (or `genpath` on this folder) so subfolders are on
 - Control / intercept plots need `intercept` and `mw` fields on each subject; reconstructed `y_mw` / `y_nomw` alone are not enough.
 - Channel label casing should match `chanlocs` (e.g. `Afz` vs `AFz`); mismatches drop channels from ROI averages.
 - Asymmetry helpers follow Broadway et al. (2015) lateral-posterior / temporoparietal contrasts; adjust channel lists at the top of those files if your montage differs.
+- Alpha power stuff is yet to be reliably proven.
