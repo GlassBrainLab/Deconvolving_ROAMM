@@ -2,6 +2,7 @@ function [EEG, residualVariance] = unfold_analysis(eegFilePath, formulaString)
 % analyzeEEGWithGLM Loads an EEG dataset, fits a GLM model using a specified
 % formula, and calculates the residual variance.
 %
+% NOTE: See run all unfold function first 
 % Args:
 %   eegFilePath (char): Full path to the EEG .set file.
 %   formulaString (char): Formula string for the GLM model (e.g., 'y ~ 1 + condition').
