@@ -138,7 +138,7 @@ averaged = average_across_groups(filtered, results.component_windows);
 
 ### Idea
 
-Compare a **restricted** unfold GLM (e.g. `y ~ 1 + is_mw`) to a **larger** nested model (e.g. MW + oculomotor splines) at every channel and deconvolution time. Under Gaussian errors, the LRT uses residual sums of squares:
+Compare a **restricted** unfold GLM (e.g. `y ~ 1 + is_mw`) to a **larger** nested model (e.g. MW + oculomotor splines) at every channel and deconvolution time. Under Gaussian errors, the LRT uses residual sums of squares: (I would recommend expirementing with the models and testing them using statistical pipeline)
 
 \[
 D = N \bigl(\log\mathrm{SSE}_{\mathrm{base}} - \log\mathrm{SSE}_{\mathrm{complex}}\bigr)
