@@ -62,7 +62,7 @@ function all_subjects_results = run_all_unfold(formula, saveString, data_path, u
         addpath(unfold_location)
     end
     addpath(local_unfold_helpers)
-    init_unfold % unfold funtcions in memory
+    init_unfold % unfold funtcions in memory, also has to be on path 
 
     % get event variable names from formula str
     required_event_vars = extract_formula_event_vars(formula);
