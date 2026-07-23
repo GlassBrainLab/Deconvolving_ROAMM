@@ -124,6 +124,7 @@ saveString = 'all_subjects_results.mat';
 unfold_output_subdir = 'unfold_analysis';
 all_subjects_results = run_all_unfold(formula, saveString, data_path, unfold_output_subdir);
 ```
+NOTE: for splines you need to specify how many splines to use in the formula via spl(ampDeg, n_splines) 
 
 Existing unfold outputs for the same formula can be reused; you are prompted before overwriting.
 
